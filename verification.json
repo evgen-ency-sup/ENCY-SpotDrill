@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-12-06",
+  "publishedAt": "2026-12-07",
+  "productName": "SpotDrill",
+  "version": "0.1.0-preview.5",
+  "sdk": "camapi/3.0.22",
+  "sdkStamp": "license:461803",
+  "mvid": "08b32ce9-4aee-4f4f-97dd-5fc7a7aaf187",
+  "dextSha256": "f6878e878523d72b60cf6e1e32321cb4d307a8ea795619a0d0c78052b68ad5e2",
+  "dllSha256": "12a9fe10222b0eceb9823c5703a01c4da3226facc6161bd964f44e6113c27fcc",
+  "settingsSha256": "e0ddd2cdde03bcec5a1beb12c91d2cf22f5b9b04c28ec270ae8b803901f0eb29",
+  "payloadEntries": [
+    "SpotDrill.dll",
+    "SpotDrill.settings.json"
+  ],
+  "automatedTests": {
+    "assignment": "37/37",
+    "core": "13/13"
+  },
+  "manualChecks": "Earlier previews were confirmed by hand in ENCY 3; this build passed the automated tests and has not yet been run by hand in ENCY",
+  "otherLicensesVerified": false
+}

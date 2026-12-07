@@ -1,0 +1,16 @@
+{
+  "id": "SpotDrill",
+  "publicName": "SpotDrill",
+  "version": "0.1.0-preview.5",
+  "product": "ENCY 3",
+  "language": "en",
+  "sdkVersion": "3.0.22",
+  "targetFramework": "net10.0-windows",
+  "operationTypeId": "SpotDrillingOp",
+  "entryPoints": [
+    "SpotDrill.JobAssignment"
+  ],
+  "logDirectory": "%APPDATA%\\ENCY SOFTWARE\\SpotDrill\\logs",
+  "status": "manual-test-preview",
+  "updateRequiresRestart": true
+}
