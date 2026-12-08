@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-12-06",
-  "publishedAt": "2026-12-07",
+  "checkedAt": "2026-12-09",
+  "publishedAt": "2026-12-09",
   "productName": "SpotDrill",
-  "version": "0.1.0-preview.5",
+  "version": "0.1.0-preview.6",
   "sdk": "camapi/3.0.22",
   "sdkStamp": "license:461803",
-  "mvid": "08b32ce9-4aee-4f4f-97dd-5fc7a7aaf187",
-  "dextSha256": "f6878e878523d72b60cf6e1e32321cb4d307a8ea795619a0d0c78052b68ad5e2",
-  "dllSha256": "12a9fe10222b0eceb9823c5703a01c4da3226facc6161bd964f44e6113c27fcc",
-  "settingsSha256": "e0ddd2cdde03bcec5a1beb12c91d2cf22f5b9b04c28ec270ae8b803901f0eb29",
+  "mvid": "95ae21c5-86ba-434d-9c4a-bc16428be3a0",
+  "dextSha256": "5911a5866a778e605d8ea2df3d09aeff428406f747d2f0a23ea884623f26822a",
+  "dllSha256": "cc39d08c0040233927625594fa229c9c6ea301d33503ee7d2234a0ea407bcb8a",
+  "settingsSha256": "ca3d6c4d549d7634464509e12280ca0927ecded1d12a81773a1c892614bdbc36",
   "payloadEntries": [
     "SpotDrill.dll",
     "SpotDrill.settings.json"
@@ -17,6 +17,6 @@
     "assignment": "37/37",
     "core": "13/13"
   },
-  "manualChecks": "Earlier previews were confirmed by hand in ENCY 3; this build passed the automated tests and has not yet been run by hand in ENCY",
+  "manualChecks": "Earlier previews were confirmed by hand in ENCY 3. The default tool was checked in ENCY 3.4.1 with this code loaded into a running ENCY (new project, second operation, save); the installed package has not yet been run by hand",
   "otherLicensesVerified": false
 }

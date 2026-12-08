@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.0-preview.6 - 2026-12-09
+
+- Default tool: a new Spot drilling operation gets the 8mm Spot drill (No. 137) of the standard tool library instead of the hole machining drill. The tool is added to the project once and shared by later Spot drilling operations.
+
 ## 0.1.0-preview.5 - 2026-12-06
 
 - Part model: holes on rounded or inclined surfaces are no longer rejected — the top is taken from the hole edge on the hole axis.

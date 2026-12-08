@@ -3,6 +3,7 @@
   "description": "Spot drilling with manual levels from stock or part geometry.",
   "module_path": "${extensionJsonFolder}\\SpotDrill.dll",
   "extensions": [
+    { "Global": { "name": "Spot drilling default tool", "id": "SpotDrill.DefaultTool" } },
     {
       "model_former_items": {
         "name": "Spot drilling",
