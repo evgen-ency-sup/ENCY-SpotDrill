@@ -6,4 +6,5 @@
 - The package carries the SDK stamp of the build machine's CAM license 461803; operation on other licenses has not been verified. Do not remove or bypass the stamp.
 - Operation type `SpotDrillingOp`; extension roles `SpotDrill.JobAssignment` and `SpotDrill.DefaultTool`; log folder `%APPDATA%\ENCY SOFTWARE\SpotDrill\logs`.
 - The default tool comes from the standard tool library `Libraries\Tools\Examples\ToolKit.db` (tool No. 137, 8mm Spot drill). It was checked on ENCY 3.4.1.
+- The code of release 0.1.0 was checked by hand in ENCY 3.4.1.
 

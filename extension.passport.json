@@ -1,7 +1,7 @@
 {
   "id": "SpotDrill",
   "publicName": "SpotDrill",
-  "version": "0.1.0-preview.6",
+  "version": "0.1.0",
   "product": "ENCY 3",
   "language": "en",
   "sdkVersion": "3.0.22",
@@ -12,6 +12,6 @@
     "SpotDrill.DefaultTool"
   ],
   "logDirectory": "%APPDATA%\\ENCY SOFTWARE\\SpotDrill\\logs",
-  "status": "manual-test-preview",
+  "status": "release",
   "updateRequiresRestart": true
 }

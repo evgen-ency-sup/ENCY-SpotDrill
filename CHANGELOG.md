@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.0 - 2026-12-10
+
+- First release: the code of 0.1.0-preview.6 without changes; that code was checked by hand in ENCY 3.4.1.
+
 ## 0.1.0-preview.6 - 2026-12-09
 
 - Default tool: a new Spot drilling operation gets the 8mm Spot drill (No. 137) of the standard tool library instead of the hole machining drill. The tool is added to the project once and shared by later Spot drilling operations.

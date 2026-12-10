@@ -6,9 +6,9 @@ SpotDrill adds the **Spot drilling** operation to the **Holes** group of ENCY 3 
 
 A new **Spot drilling** operation starts with the **8mm Spot drill** of the standard tool library.
 
-## Current version: 0.1.0-preview.6
+## Current version: 0.1.0
 
-A preview for manual testing. See the [Changelog](CHANGELOG.md) and the [Release notes](RELEASE_NOTES.md).
+First release. See the [Changelog](CHANGELOG.md) and the [Release notes](RELEASE_NOTES.md).
 
 ## How it works
 

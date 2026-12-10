@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-09",
-  "publishedAt": "2026-12-09",
+  "checkedAt": "2026-12-10",
+  "publishedAt": "2026-12-10",
   "productName": "SpotDrill",
-  "version": "0.1.0-preview.6",
+  "version": "0.1.0",
   "sdk": "camapi/3.0.22",
   "sdkStamp": "license:461803",
-  "mvid": "95ae21c5-86ba-434d-9c4a-bc16428be3a0",
-  "dextSha256": "5911a5866a778e605d8ea2df3d09aeff428406f747d2f0a23ea884623f26822a",
-  "dllSha256": "cc39d08c0040233927625594fa229c9c6ea301d33503ee7d2234a0ea407bcb8a",
+  "mvid": "4d5b9904-3f41-403d-af83-a4dca260a00d",
+  "dextSha256": "9d82920eadbb7e7dbf46138943e832b17662740d55ca8749034e9fe32ca5f26f",
+  "dllSha256": "acf6d75450ebabda09f50b3bf039cbf34e9241205089625964f4fe3e30f46352",
   "settingsSha256": "ca3d6c4d549d7634464509e12280ca0927ecded1d12a81773a1c892614bdbc36",
   "payloadEntries": [
     "SpotDrill.dll",
@@ -17,6 +17,6 @@
     "assignment": "37/37",
     "core": "13/13"
   },
-  "manualChecks": "Earlier previews were confirmed by hand in ENCY 3. The default tool was checked in ENCY 3.4.1 with this code loaded into a running ENCY (new project, second operation, save); the installed package has not yet been run by hand",
+  "manualChecks": "The installed 0.1.0-preview.6 package was checked by hand in ENCY 3.4.1: a new Spot drilling operation got the 8mm Spot drill, Apply wrote levels for 57 of 57 holes. Release 0.1.0 has the same code with a new version number",
   "otherLicensesVerified": false
 }
